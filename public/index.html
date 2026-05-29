@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pergunte ao Autor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-wrapper">
+        <div class="chat-container">
+            <header>
+                <div class="header-line"></div>
+                <span class="header-text">Pergunte ao Autor</span>
+            </header>
+            
+            <div id="chat-container" class="chat-messages">
+                <div class="author-portrait">
+                    <img src="machado.png" alt="Retrato de Machado de Assis" onerror="this.onerror=null; this.src='https://via.placeholder.com/150x150/FF4A4A/FFFFFF?text=MA';">
+                </div>
+                
+                </div>
+            
+            <footer>
+                <form id="chat-form" style="width: 100%; display: flex; justify-content: center;">
+                    <input 
+                        type="text" 
+                        id="user-input" 
+                        placeholder="Digite sua mensagem..." 
+                        autocomplete="off" 
+                        required
+                    >
+                </form>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
